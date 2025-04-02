@@ -1,0 +1,11 @@
+# Default initial positions for mobilearm's ros2_control fake system
+
+initial_positions:
+  arm_base_joint: 0
+  arm_elbow_joint: 0
+  arm_shoulder_joint: 0
+  arm_wrist_joint: 0
+  caster_steering_joint: 0
+  caster_wheel_joint: 0
+  fl_wheel_joint: 0
+  fr_wheel_joint: 0

@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: robotnik_description
+    relative_path: robots/rbkairos/rbkairos_plus.urdf.xacro
+  srdf:
+    relative_path: config/rbkairos.srdf
+  package_settings:
+    author_name: cairui
+    author_email: xilianglanling@gamil.com
+    generated_timestamp: 1743605774
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
