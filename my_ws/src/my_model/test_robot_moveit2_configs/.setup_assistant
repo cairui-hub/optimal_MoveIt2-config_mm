@@ -6,8 +6,8 @@ moveit_setup_assistant_config:
     relative_path: config/mobilearm.srdf
   package_settings:
     author_name: cairui
-    author_email: xilianglanling@gmail.com
-    generated_timestamp: 1743586506
+    author_email: gao@gmail.com
+    generated_timestamp: 1744194675
   control_xacro:
     command:
       - position

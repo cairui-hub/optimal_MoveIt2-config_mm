@@ -6,8 +6,8 @@ moveit_setup_assistant_config:
     relative_path: config/rbkairos.srdf
   package_settings:
     author_name: cairui
-    author_email: xilianglanling@gamil.com
-    generated_timestamp: 1743605774
+    author_email: gao@gmail.com
+    generated_timestamp: 1744206458
   control_xacro:
     command:
       - position

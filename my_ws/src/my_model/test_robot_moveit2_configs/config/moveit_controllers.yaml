@@ -4,16 +4,13 @@ moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControll
 
 moveit_simple_controller_manager:
   controller_names:
-    - arm_controller
+    - mobile_arm_controller
 
-  arm_controller:
+  mobile_arm_controller:
     type: FollowJointTrajectory
     joints:
+      - virtual_joint
       - arm_base_joint
       - arm_shoulder_joint
       - arm_elbow_joint
       - arm_wrist_joint
-      - caster_steering_joint
-      - caster_wheel_joint
-      - fl_wheel_joint
-      - fr_wheel_joint

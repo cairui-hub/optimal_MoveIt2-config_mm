@@ -38,23 +38,3 @@ joint_limits:
     max_velocity: 3.1415926710430857
     has_acceleration_limits: false
     max_acceleration: 0
-  robot_back_left_wheel_joint:
-    has_velocity_limits: true
-    max_velocity: 100.000001
-    has_acceleration_limits: false
-    max_acceleration: 0
-  robot_back_right_wheel_joint:
-    has_velocity_limits: true
-    max_velocity: 100.000001
-    has_acceleration_limits: false
-    max_acceleration: 0
-  robot_front_left_wheel_joint:
-    has_velocity_limits: true
-    max_velocity: 100.000001
-    has_acceleration_limits: false
-    max_acceleration: 0
-  robot_front_right_wheel_joint:
-    has_velocity_limits: true
-    max_velocity: 100.000001
-    has_acceleration_limits: false
-    max_acceleration: 0

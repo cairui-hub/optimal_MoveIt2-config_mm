@@ -1,0 +1,27 @@
+[submodule "my_ws/src/robotnik_sensors"]
+	path = my_ws/src/robotnik_sensors
+	url = https://github.com/RobotnikAutomation/robotnik_sensors.git
+	branch = humble-devel
+[submodule "my_ws/src/moveit2"]
+	path = my_ws/src/moveit2
+	url = https://github.com/moveit/moveit2.git
+	branch = humble
+[submodule "my_ws/src/fundament/moveit_resources"]
+	path = my_ws/src/fundament/moveit_resources
+	url = https://github.com/moveit/moveit_resources.git
+	branch = humble
+[submodule "my_ws/src/fundament/moveit_msgs"]
+	path = my_ws/src/fundament/moveit_msgs
+	url = https://github.com/moveit/moveit_msgs.git
+	branch = humble
+[submodule "my_ws/src/fundament/bio_ik2_ros2"]
+	path = my_ws/src/fundament/bio_ik2_ros2
+	url = https://github.com/LeoBoticsHub/bio_ik2_ros2.git
+	branch = ros2
+[submodule "my_ws/src/fundament/pick_ik"]
+	path = my_ws/src/fundament/pick_ik
+	url = https://github.com/PickNikRobotics/pick_ik.git
+[submodule "my_ws/src/fundament/warehouse_ros_mongo"]
+	path = my_ws/src/fundament/warehouse_ros_mongo
+	url = https://github.com/moveit/warehouse_ros_mongo.git
+	branch = ros2

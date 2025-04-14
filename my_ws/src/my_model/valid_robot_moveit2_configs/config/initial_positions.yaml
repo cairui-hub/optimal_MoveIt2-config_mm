@@ -7,8 +7,4 @@ initial_positions:
   robot_arm_wrist_1_joint: 0
   robot_arm_wrist_2_joint: 0
   robot_arm_wrist_3_joint: 0
-  robot_back_left_wheel_joint: 0
-  robot_back_right_wheel_joint: 0
-  robot_front_left_wheel_joint: 0
-  robot_front_right_wheel_joint: 0
-  world_base: 0
+  world_joint: 0

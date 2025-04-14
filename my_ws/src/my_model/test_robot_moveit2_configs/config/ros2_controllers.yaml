@@ -3,24 +3,21 @@ controller_manager:
   ros__parameters:
     update_rate: 100  # Hz
 
-    arm_controller:
+    mobile_arm_controller:
       type: joint_trajectory_controller/JointTrajectoryController
 
 
     joint_state_broadcaster:
       type: joint_state_broadcaster/JointStateBroadcaster
 
-arm_controller:
+mobile_arm_controller:
   ros__parameters:
     joints:
+      - virtual_joint
       - arm_base_joint
       - arm_shoulder_joint
       - arm_elbow_joint
       - arm_wrist_joint
-      - caster_steering_joint
-      - caster_wheel_joint
-      - fl_wheel_joint
-      - fr_wheel_joint
     command_interfaces:
       - position
     state_interfaces:

@@ -3,14 +3,14 @@ controller_manager:
   ros__parameters:
     update_rate: 100  # Hz
 
-    arm_controller:
+    mobile_arm_controller:
       type: joint_trajectory_controller/JointTrajectoryController
 
 
     joint_state_broadcaster:
       type: joint_state_broadcaster/JointStateBroadcaster
 
-arm_controller:
+mobile_arm_controller:
   ros__parameters:
     joints:
       - world_base
@@ -20,10 +20,6 @@ arm_controller:
       - robot_arm_wrist_1_joint
       - robot_arm_wrist_2_joint
       - robot_arm_wrist_3_joint
-      - robot_back_left_wheel_joint
-      - robot_back_right_wheel_joint
-      - robot_front_left_wheel_joint
-      - robot_front_right_wheel_joint
     command_interfaces:
       - position
     state_interfaces:

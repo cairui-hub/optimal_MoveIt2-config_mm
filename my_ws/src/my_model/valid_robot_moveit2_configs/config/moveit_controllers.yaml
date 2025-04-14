@@ -4,24 +4,15 @@ moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControll
 
 moveit_simple_controller_manager:
   controller_names:
-    - arm_controller
-    - hand_controller
+    - mobile_arm_controller
 
-  arm_controller:
+  mobile_arm_controller:
     type: FollowJointTrajectory
     joints:
-      - world_base
+      - world_joint
       - robot_arm_shoulder_pan_joint
       - robot_arm_shoulder_lift_joint
       - robot_arm_elbow_joint
       - robot_arm_wrist_1_joint
       - robot_arm_wrist_2_joint
-      - robot_arm_wrist_3_joint
-      - robot_back_left_wheel_joint
-      - robot_back_right_wheel_joint
-      - robot_front_left_wheel_joint
-      - robot_front_right_wheel_joint
-  hand_controller:
-    type: FollowJointTrajectory
-    joints:
       - robot_arm_wrist_3_joint
