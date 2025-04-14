@@ -1,9 +1,9 @@
-[submodule "my_ws/src/robotnik_sensors"]
-	path = my_ws/src/robotnik_sensors
+[submodule "my_ws/src/fundament/robotnik_sensors"]
+	path = my_ws/src/fundament/robotnik_sensors
 	url = https://github.com/RobotnikAutomation/robotnik_sensors.git
 	branch = humble-devel
-[submodule "my_ws/src/moveit2"]
-	path = my_ws/src/moveit2
+[submodule "my_ws/src/fundament/moveit2"]
+	path = my_ws/src/fundament/moveit2
 	url = https://github.com/moveit/moveit2.git
 	branch = humble
 [submodule "my_ws/src/fundament/moveit_resources"]
