@@ -5,15 +5,7 @@
 [submodule "my_ws/src/fundament/moveit2"]
 	path = my_ws/src/fundament/moveit2
 	url = https://github.com/moveit/moveit2.git
-	branch = humble
-[submodule "my_ws/src/fundament/moveit_resources"]
-	path = my_ws/src/fundament/moveit_resources
-	url = https://github.com/moveit/moveit_resources.git
-	branch = humble
-[submodule "my_ws/src/fundament/moveit_msgs"]
-	path = my_ws/src/fundament/moveit_msgs
-	url = https://github.com/moveit/moveit_msgs.git
-	branch = humble
+	branch = main
 [submodule "my_ws/src/fundament/bio_ik2_ros2"]
 	path = my_ws/src/fundament/bio_ik2_ros2
 	url = https://github.com/LeoBoticsHub/bio_ik2_ros2.git
