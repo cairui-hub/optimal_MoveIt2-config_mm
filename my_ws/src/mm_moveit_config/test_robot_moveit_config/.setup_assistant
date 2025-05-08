@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: mobilearm
+    relative_path: urdf/mobilearm.urdf.xacro
+  srdf:
+    relative_path: config/mobilearm.srdf
+  package_settings:
+    author_name: Cairui Gao
+    author_email: Gao@igmr.rwth-aachen.de
+    generated_timestamp: 1746027945
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
