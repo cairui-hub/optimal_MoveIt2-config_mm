@@ -17,3 +17,7 @@
 	path = my_ws/src/fundament/warehouse_ros_mongo
 	url = https://github.com/moveit/warehouse_ros_mongo.git
 	branch = ros2
+[submodule "my_ws/src/fundament/Universal_Robots_ROS2_Description"]
+	path = my_ws/src/fundament/Universal_Robots_ROS2_Description
+	url = https://github.com/RobotnikAutomation/Universal_Robots_ROS2_Description.git
+	branch = humble
