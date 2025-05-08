@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>mm_mp_benchmark</name>
+  <version>1.0.0</version>
+  <description>Scenarios, configurations, launch files, and benchmark result databases for 
+  MoveIt benchmarking of mobile manipulators.</description>
+
+  <author email="Gao@igmr.rwth-aachen.de">Cairui Gao</author>
+  <maintainer email="Gao@igmr.rwth-aachen.de">Cairui Gao</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>moveit_ros_benchmarks</exec_depend>
+  <exec_depend>test_robot_moveit_config</exec_depend>
+  <exec_depend>rclcpp</exec_depend>
+  <exec_depend>moveit_msgs</exec_depend>
+  <exec_depend>geometric_shapes</exec_depend>
+  <exec_depend>geometric_msgs</exec_depend>
+  <exec_depend>shape_msgs</exec_depend>
+
+  <export>
+      <build_type>ament_cmake</build_type>
+  </export>
+</package>
