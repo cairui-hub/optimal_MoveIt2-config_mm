@@ -1,0 +1,33 @@
+version: "3.8"
+
+services:
+  ros2:
+    build: ../docker_env
+    container_name: ros2-dev
+    environment:
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+    volumes:
+      - ../my_ws:/home/cairui/my_ws  
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    entrypoint: ["/bin/bash", "-c", "source /opt/ros/humble/setup.bash && exec /bin/bash"]
+    networks:
+      - ros-mongo-network
+    depends_on:
+      - mongodb
+
+  mongodb:
+    image: mongo:3.2
+    container_name: mongodb
+    ports:
+      - "33829:27017"
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - ros-mongo-network
+
+volumes:
+  mongodb_data:
+
+networks:
+  ros-mongo-network:
