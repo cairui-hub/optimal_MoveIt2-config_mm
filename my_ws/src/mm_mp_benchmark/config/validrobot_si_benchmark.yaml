@@ -1,0 +1,60 @@
+# This configuration benchmarks five predefined motion queries for the "mobile_arm" group, which is defined 
+# as a single planning group from "world" to "hand". 
+# All using the initial state "VRstart" and the "open/single_room/double_room" scene. All data is loaded from 
+# a local Docker container running the MoveIt Warehouse.
+
+# 23 different planners from OMPL are run a total of 100 times each, with a
+# maximum of 15 seconds per run.  Output is stored in the ~/my_ws/src/benchmark_results/log_vr_si/ directory.
+parameters:
+  name: test
+  runs: 2
+  group: mobile_arm       # Required
+  timeout: 10.0
+  output_directory:  /home/cairui/my_ws/src/benchmark_results/log_vr_si
+  queries_regex: vr_motion3
+  start_states_regex: VRstart
+planning_pipelines:
+  pipelines: [OMPL_ALL]
+  OMPL_ALL:
+    name: ompl
+    planners:
+    #  - AnytimePathShortening
+      #- BFMT
+      - LBTRRT
+      #- SPARStwo
+      - FMT
+      #- SPARS
+      - EST
+      #- BiEST
+      - ProjEST
+      - PDST
+      - RRT
+      #- RRTConnect
+      - RRTstar
+      - TRRT
+      #- BiTRRT
+      - STRIDE
+      - PRM
+      #- LazyPRM
+      #- PRMstar
+      - LazyPRMstar
+      - SBL
+      - KPIECE
+      - BKPIECE
+      - LBKPIECE
+  #CHOMP:
+  #  name: chomp
+  #  planners:
+  #    - CHOMP
+  #STOMP:
+  #  name: stomp
+  #  planners:
+  #    - STOMP
+  #PILZ_LIN:
+  #  name: pilz_industrial_motion_planner
+  #  planners:
+  #    - LIN
+  #parallel_pipelines: [ompl_all]
+  #ompl_all:
+  #  pipelines: [ompl, ompl, ompl]
+  #  planner_ids: [RRTConnect, RRTstar, RRT]
