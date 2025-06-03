@@ -10,4 +10,4 @@ docker restart mongodb
 docker restart ros2-dev
 
 # enter the ros2-dev container interactive interface
-docker exec -it ros2-dev bash
+docker exec -it -e DISPLAY=$DISPLAY ros2-dev bash
