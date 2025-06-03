@@ -84,7 +84,7 @@ def generate_launch_description():
 
     declare_args = [
         #DeclareLaunchArgument("scene_type", default_value="double_room"),
-        DeclareLaunchArgument("benchmark_yaml", default_value="config/validrobot_benchmark.yaml"),
+        DeclareLaunchArgument("benchmark_yaml", default_value="config/validrobot_se_benchmark.yaml"),
         DeclareLaunchArgument("scene_name", default_value="dr_vr"),
         DeclareLaunchArgument("robot_name", default_value="rbkairos"),
         DeclareLaunchArgument("config_package", default_value="valid_robot_moveit_config_2"),
