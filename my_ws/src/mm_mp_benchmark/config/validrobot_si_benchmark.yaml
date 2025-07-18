@@ -10,7 +10,7 @@ parameters:
   runs: 2
   group: mobile_arm       # Required
   timeout: 10.0
-  output_directory:  /home/cairui/my_ws/src/benchmark_results/log_vr_si
+  output_directory:  /home/username/my_ws/src/benchmark_results/log_vr_si
   queries_regex: vr_motion3
   start_states_regex: VRstart
 planning_pipelines:

@@ -6,7 +6,7 @@
   MoveIt benchmarking of mobile manipulators.</description>
 
   <author email="Gao@igmr.rwth-aachen.de">Cairui Gao</author>
-  <maintainer email="Gao@igmr.rwth-aachen.de">Cairui Gao</maintainer>
+  <maintainer email="xilianglanling@gmail.com">Cairui Gao</maintainer>
   <license>BSD</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
